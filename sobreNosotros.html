@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros - Zaragoza Boxing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="imgs/logo.jpeg" alt="Logotipo Zaragoza Boxing" class="logo-img">
+                <span class="logo-text">Zaragoza Boxing</span>
+            </a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="clases.html">Programas</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="height: 60vh;">
+        <div class="hero-content">
+            <h1 style="font-size: 3rem;">Nuestra Historia</h1>
+            <p>Forjando carácter y disciplina bajo una dirección experta</p>
+        </div>
+    </section>
+
+    <section class="section fade-in">
+        <div class="about-content">
+            <div class="about-text">
+                <h2 style="text-align: left; margin-bottom: 2rem;">Nuestra Identidad</h2>
+                <p>Zaragoza Boxing nace de una visión clara: establecer un espacio donde la técnica del boxeo y el desarrollo personal converjan. Independientemente del nivel de experiencia, ofrecemos un entorno profesional para descubrir el potencial transformador de este deporte.</p>
+                
+                <p>Bajo la dirección exclusiva de <strong>Diego Alberto Zaragoza Palacios</strong>, nuestro gimnasio se ha consolidado como un centro de referencia. La atención personalizada del entrenador garantiza que cada alumno, desde principiantes hasta competidores, reciba una instrucción técnica precisa y adaptada a sus objetivos.</p>
+
+                <p>Nuestra filosofía trasciende el deporte; entendemos el boxeo como una disciplina integral que fomenta el respeto, la perseverancia y la fortaleza mental.</p>
+            </div>
+            <div class="about-image">
+                <div class="video-container" style="position: relative; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+                    <video 
+                        width="100%" 
+                        height="auto" 
+                        controls 
+                        poster="imgs/sobreNosotros.jpeg"
+                        style="border-radius: 15px;">
+                        <source src="imgs/sobreNosotros.mp4" type="video/mp4">
+                        <source src="imgs/sobreNosotros.webm" type="video/webm">
+                        <img src="imgs/sobreNosotros.jpeg" alt="Instalaciones Zaragoza Boxing" style="width: 100%; border-radius: 15px;">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section fade-in">
+        <div class="schedule-grid">
+            <div class="schedule-card">
+                <h3>Misión</h3>
+                <p>Formar atletas de excelencia técnica e integridad personal. Nuestro objetivo es integrar los valores fundamentales del boxeo en el desarrollo integral de cada miembro de nuestra comunidad a través de una enseñanza dedicada.</p>
+            </div>
+            <div class="schedule-card">
+                <h3>Visión</h3>
+                <p>Consolidarnos como la institución líder en la enseñanza del boxeo en la región, distinguiéndonos por la calidad de nuestra instrucción técnica y el impacto positivo en la comunidad.</p>
+            </div>
+            <div class="schedule-card">
+                <h3>Valores Institucionales</h3>
+                <p>Respeto, Disciplina, Trabajo, Perseverancia y Humildad. Estos pilares rigen cada sesión de entrenamiento y definen la cultura de Zaragoza Boxing.</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="section fade-in" style="text-align: center;">
+        <h2>¿Listo para iniciar tu entrenamiento?</h2>
+        <p style="font-size: 1.2rem; margin-bottom: 2rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+            En Zaragoza Boxing no solo entrenarás tu cuerpo, forjarás tu carácter. Únete a una comunidad que te apoyará en cada paso de tu proceso bajo la guía de un experto.
+        </p>
+        <a href="contacto.html" class="cta-button">Reservar Sesión de Evaluación</a>
+        <a href="clases.html" class="cta-button">Ver Horarios Disponibles</a>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 Zaragoza Boxing. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+
+        // Mobile Menu
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+
+        if(mobileMenu){
+            mobileMenu.addEventListener('click', () => {
+                mobileMenu.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+
+            document.querySelectorAll('.nav-menu a').forEach(n => n.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            }));
+        }
+
+        // Fade in animation
+        const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

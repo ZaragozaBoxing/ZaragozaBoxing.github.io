@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Zaragoza Boxing - Gimnasio de Boxeo en Progreso de Obregón</title>
+    <meta name="description" content="Entrena en Zaragoza Boxing. Clases de boxeo profesional y fitness en Progreso de Obregón, Hidalgo. Entrenador Diego Zaragoza.">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="floating-elements">
+        <div class="floating-element" style="top: 20%; left: 10%; animation-delay: 0s;"></div>
+        <div class="floating-element" style="top: 60%; left: 85%; animation-delay: 2s;"></div>
+        <div class="floating-element" style="top: 80%; left: 20%; animation-delay: 4s;"></div>
+        <div class="floating-element" style="top: 30%; left: 70%; animation-delay: 1s;"></div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="imgs/logo.jpeg" alt="Logotipo Zaragoza Boxing" class="logo-img">
+                <span class="logo-text">Zaragoza Boxing</span>
+            </a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="sobreNosotros.html">Nosotros</a></li>
+                <li><a href="clases.html">Programas</a></li>
+                <li><a href="galeria.html">Galeria</a></li> 
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-logo">
+                <img src="imgs/logo.jpeg" alt="Zaragoza Boxing Logo" class="hero-logo-img">
+            </div>
+            <h1>Zaragoza Boxing</h1>
+            <p>Centro de Alto Rendimiento y Formación Deportiva</p>
+            <a href="contacto.html" class="cta-button">Solicitar Información</a>
+        </div>
+    </section>
+
+    <section class="section fade-in" id="nosotros-preview">
+        <h2>Nuestra Institución</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>En Zaragoza Boxing, nos dedicamos a la formación integral de atletas. Con una metodología probada y años de experiencia, nuestras instalaciones ofrecen el entorno profesional necesario para el desarrollo deportivo.</p>
+                
+                <p>Disponemos de equipamiento especializado para garantizar un entrenamiento de primer nivel en un ambiente de motivación constante, donde cada miembro encuentra el apoyo para superar sus límites.</p>
+                
+                <a href="sobreNosotros.html" class="cta-button">Conocer Más</a>
+            </div>
+            <div class="about-image">
+                <img src="imgs/sobreNosotros.jpeg" alt="Instalaciones del gimnasio">
+            </div>
+        </div>
+    </section>
+
+    <section class="section fade-in" id="horarios-preview">
+        <h2>Horarios de Entrenamiento</h2>
+        <div class="schedule-grid">
+            <div class="schedule-card">
+                <h3>Sesión Matutina</h3>
+                <div class="time-slot">07:00 - 08:30</div>
+                <div class="time-slot">08:00 - 09:30</div>
+                <p>Entrenamiento intensivo enfocado en acondicionamiento físico y técnica fundamental.</p>
+            </div>
+            <div class="schedule-card">
+                <h3>Sesión Vespertina</h3>
+                <div class="time-slot">18:00 - 19:30</div>
+                <div class="time-slot">19:00 - 20:30</div>
+                <p>Sesiones grupales de alto rendimiento y preparación técnica avanzada.</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="clases.html" class="cta-button">Ver Programa Completo</a>
+        </div>
+    </section>
+
+    <section class="section fade-in" style="text-align: center; margin-bottom: 4rem;">
+        <div style="background: linear-gradient(135deg, rgba(20,20,20,0.9), rgba(0,0,0,0.8)); padding: 4rem 1rem; border-radius: 20px; border: 1px solid rgba(255, 215, 0, 0.1);">
+            <h2 style="margin-bottom: 1rem;">Nuestra Comunidad</h2>
+            <p style="margin-bottom: 2.5rem; font-size: 1.1rem; max-width: 700px; margin-left: auto; margin-right: auto; color: #ddd;">
+                Te invitamos a conocer nuestras instalaciones, eventos recientes y el espíritu de compañerismo que define a Zaragoza Boxing.
+            </p>
+            <a href="galeria.html" class="cta-button">Ver Galería Institucional</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 Zaragoza Boxing. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // 1. Efecto de Scroll en Navbar
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // 2. Lógica del Menú Móvil
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+
+        if(mobileMenu) {
+            mobileMenu.addEventListener('click', () => {
+                mobileMenu.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+
+            // Cerrar menú al hacer clic en un enlace
+            document.querySelectorAll('.nav-menu a').forEach(n => n.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            }));
+        }
+
+        // 3. Animación Fade In al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // 4. Partículas de Fondo (Optimizadas)
+        function createParticle() {
+            // Límite de partículas para no alentar el celular
+            if(document.querySelectorAll('body > div[style*="position: fixed"]').length > 15) return;
+
+            const particle = document.createElement('div');
+            particle.style.position = 'fixed';
+            particle.style.width = '3px';
+            particle.style.height = '3px';
+            particle.style.background = '#ffd700';
+            particle.style.borderRadius = '50%';
+            particle.style.pointerEvents = 'none';
+            particle.style.zIndex = '-1';
+            particle.style.left = Math.random() * window.innerWidth + 'px';
+            particle.style.top = window.innerHeight + 'px';
+            particle.style.opacity = Math.random();
+            
+            document.body.appendChild(particle);
+            
+            const animation = particle.animate([
+                { transform: 'translateY(0px)', opacity: particle.style.opacity },
+                { transform: `translateY(-${window.innerHeight + 100}px)`, opacity: 0 }
+            ], {
+                duration: Math.random() * 3000 + 3000,
+                easing: 'linear'
+            });
+            
+            animation.addEventListener('finish', () => {
+                particle.remove();
+            });
+        }
+        setInterval(createParticle, 600);
+    </script>
+</body>
+</html>

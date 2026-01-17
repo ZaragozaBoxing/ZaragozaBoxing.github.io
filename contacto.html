@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Zaragoza Boxing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="imgs/logo.jpeg" alt="Logotipo Zaragoza Boxing" class="logo-img">
+                <span class="logo-text">Zaragoza Boxing</span>
+            </a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobreNosotros.html">Nosotros</a></li>
+                <li><a href="clases.html">Programas</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="height: 60vh;">
+        <div class="hero-content">
+            <h1 style="font-size: 3rem;">Contacto</h1>
+            <p>Estamos a su disposición para cualquier consulta</p>
+        </div>
+    </section>
+
+    <section class="section fade-in">
+        <h2>Canales de Comunicación</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Ubicación</h3>
+                <p><strong>Dirección:</strong> Rodríguez Puebla, Centro, 42733 Ejido del Centro, Hgo.</p>
+                <p><strong>Ciudad:</strong> Progreso de Obregón, Hidalgo.</p>
+                <p><strong>Código Postal:</strong> 42733</p>
+                <br>
+                
+                <h3>Teléfonos</h3>
+                <p><strong>WhatsApp:</strong> +52 771 347 7038</p>
+                <p><strong>Atención Directa:</strong> +52 772 145 8137</p>
+                <br>
+                
+                <h3>Correo Electrónico</h3>
+                <p>zaragozabozing@gmail.com</p>
+            </div>
+            
+            <div class="contact-info">
+                <h3>Horarios de Atención</h3>
+                <p style="margin-bottom: 1rem; font-size: 0.9rem; color: #ccc;">Nuestras instalaciones permanecen abiertas durante los bloques de entrenamiento:</p>
+                
+                <div class="schedule-card" style="margin-bottom: 1rem; text-align: left; padding: 1.5rem;">
+                    <h4 style="color: #ffd700; margin-bottom: 0.5rem;">Turno Matutino</h4>
+                    <p>Lunes a Viernes: 07:00 AM - 09:30 AM</p>
+                </div>
+                
+                <div class="schedule-card" style="margin-bottom: 1rem; text-align: left; padding: 1.5rem;">
+                    <h4 style="color: #ffd700; margin-bottom: 0.5rem;">Turno Vespertino</h4>
+                    <p>Lunes a Viernes: 05:00 PM - 08:30 PM</p>
+                </div>
+                
+                <h3 style="margin-top: 2rem;">Redes Sociales</h3>
+                <p>📸 <strong>Instagram:</strong> @zaragozaboxing</p>
+                <p>📘 <strong>Facebook:</strong> ZaragozaBoxing</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section fade-in">
+        <h2>Formulario de Contacto</h2>
+        <div class="contact-content">
+            <form class="contact-form" action="https://formspree.io/f/meokekpw" method="POST" id="contactForm">
+                <input type="text" name="name" id="nombre" placeholder="Nombre Completo" required>
+                <input type="email" name="email" id="email" placeholder="Correo Electrónico" required>
+                <input type="tel" name="phone" id="telefono" placeholder="Número de Teléfono">
+                
+                <select name="subject" id="asunto" style="padding: 1rem; border: none; border-radius: 8px; background: rgba(255, 255, 255, 0.1); color: #fff; backdrop-filter: blur(10px); border: 1px solid rgba(255, 215, 0, 0.3);">
+                    <option value="" style="color: #000;">Seleccione el motivo de su consulta</option>
+                    <option value="clase_prueba" style="color: #000;">Solicitud de clase de prueba</option>
+                    <option value="informacion_clases" style="color: #000;">Información sobre programas</option>
+                    <option value="planes_precios" style="color: #000;">Consulta de precios</option>
+                    <option value="otro" style="color: #000;">Otro asunto</option>
+                </select>
+                
+                <textarea name="message" id="mensaje" placeholder="Escriba su mensaje aquí..." rows="4" required></textarea>
+                
+                <input type="hidden" name="_subject" value="Nuevo cliente interesado - Zaragoza Boxing">
+                <input type="hidden" name="_captcha" value="false">
+                
+                <button type="submit" class="submit-btn">Enviar Mensaje</button>
+            </form>
+            
+            <div class="contact-info">
+                <h3>Proceso de Atención</h3>
+                <div class="class-card" style="padding: 1.5rem;">
+                    <p>✅ <strong>Respuesta Garantizada:</strong> Nuestro equipo administrativo responderá a su solicitud en un plazo no mayor a 24 horas hábiles.</p>
+                </div>
+                <div class="class-card" style="padding: 1.5rem;">
+                    <p>🎯 <strong>Asesoría Personalizada:</strong> Le orientaremos para elegir el plan que mejor se adapte a sus objetivos personales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section fade-in">
+        <h2>Ubicación y Acceso</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3 class="class-title">Acceso Vehicular</h3>
+                <p>Nuestras instalaciones se encuentran en el centro de Progreso de Obregón, Hidalgo. Contamos con facilidades de estacionamiento para miembros activos.</p>
+                
+                <h3 class="class-title">Transporte Público</h3>
+                <p>Ruta principal hacia Progreso. Descenso recomendado en la parada "Bicentenario".</p>
+                
+                <h3 class="class-title">Referencias Visuales</h3>
+                <p>• Acceso principal: Portón blanco.</p>
+                <p>• Ubicación: A dos cuadras de la Unidad Deportiva de Progreso.</p>
+                <p>• Punto de referencia: Costado de la Iglesia Sinaí.</p>
+            </div>
+            <div class="about-image" style="background: none; box-shadow: none; display: block;">
+                <div class="simple-map-container" style="overflow: hidden; border-radius: 15px; width: 100%;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3743.255846104671!2d-99.18324729999999!3d20.2482214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d17d646668343d%3A0x6f00b776538e2e92!2sCentro%20De%20Convenciones%20Bicentenario%20Progreso%20De%20Obregon%20Hidalgo!5e0!3m2!1ses-419!2smx!4v1749241370365!5m2!1ses-419!2smx" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade" 
+                        title="Mapa de ubicación - Zaragoza Boxing">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section fade-in">
+        <h2>Preguntas Frecuentes</h2>
+        <div class="schedule-grid">
+            <div class="schedule-card">
+                <h3>Requisitos de Experiencia</h3>
+                <p>No se requiere experiencia previa. Nuestros programas están estructurados pedagógicamente para todos los niveles, desde iniciación hasta competición.</p>
+            </div>
+            <div class="schedule-card">
+                <h3>Equipamiento Necesario</h3>
+                <p>Se requiere ropa deportiva cómoda e hidratación. La institución facilita el equipo técnico (guantes y vendas) para sus primeras sesiones de prueba.</p>
+            </div>
+            <div class="schedule-card">
+                <h3>Proceso de Inscripción</h3>
+                <p>Puede gestionar su inscripción directamente en nuestras instalaciones, vía WhatsApp o mediante el formulario oficial en este sitio web.</p>
+            </div>
+            <div class="schedule-card">
+                <h3>Comunidad Mixta</h3>
+                <p>Contamos con entrenamiento integral para damas y caballeros. Fomentamos un ambiente de respeto y profesionalismo para todos nuestros atletas.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 Zaragoza Boxing. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+
+        // Mobile Menu Logic
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+
+        if(mobileMenu){
+            mobileMenu.addEventListener('click', () => {
+                mobileMenu.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+
+            document.querySelectorAll('.nav-menu a').forEach(n => n.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            }));
+        }
+
+        // Fade In Animation
+        const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Form Submission Logic
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            const nombre = document.getElementById('nombre').value;
+            const email = document.getElementById('email').value;
+            const mensaje = document.getElementById('mensaje').value;
+            
+            if (!nombre || !email || !mensaje) {
+                e.preventDefault();
+                alert('Por favor, complete todos los campos obligatorios para procesar su solicitud.');
+                return;
+            }
+            
+            const submitBtn = document.querySelector('.submit-btn');
+            submitBtn.textContent = 'Procesando envío...';
+        });
+
+        // Form Styling UX
+        const select = document.getElementById('asunto');
+        select.addEventListener('focus', function() {
+            this.style.borderColor = '#ff6b6b';
+            this.style.boxShadow = '0 0 20px rgba(255, 107, 107, 0.3)';
+        });
+        
+        select.addEventListener('blur', function() {
+            this.style.borderColor = 'rgba(255, 215, 0, 0.3)';
+            this.style.boxShadow = 'none';
+        });
+    </script>
+</body>
+</html>

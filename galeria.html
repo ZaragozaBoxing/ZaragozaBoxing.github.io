@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería Institucional - Zaragoza Boxing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="imgs/logo.jpeg" alt="Logotipo Zaragoza Boxing" class="logo-img">
+                <span class="logo-text">Zaragoza Boxing</span>
+            </a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobreNosotros.html">Nosotros</a></li>
+                <li><a href="clases.html">Programas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="height: 40vh; min-height: 300px;">
+        <div class="hero-content">
+            <h1 style="font-size: 3rem;">Nuestra Comunidad</h1>
+            <p>Instalaciones y Entrenamientos</p>
+        </div>
+    </section>
+
+    <section class="section fade-in">
+        
+        <div class="simple-gallery-grid" id="gallery-grid">
+            
+            <div class="gallery-image-wrapper"><img src="imgs/ekipo1.jpeg" loading="lazy"></div>
+            <div class="gallery-image-wrapper"><img src="imgs/ekipo2.jpeg" loading="lazy"></div>
+            <div class="gallery-image-wrapper"><img src="imgs/ekipo3.jpeg" loading="lazy"></div>
+            <div class="gallery-image-wrapper"><img src="imgs/ekipo4.jpeg" loading="lazy"></div>
+            
+            </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 Zaragoza Boxing. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // 1. Script para Generar la Galería (g1.jpeg a g59.jpeg)
+        document.addEventListener('DOMContentLoaded', function() {
+            const galleryContainer = document.getElementById('gallery-grid');
+            
+            // Configuración: De la imagen 1 a la 59
+            const start = 1;
+            const end = 59; 
+
+            for (let i = start; i <= end; i++) {
+                // Crear el contenedor de la imagen
+                const div = document.createElement('div');
+                div.className = 'gallery-image-wrapper';
+                
+                // Crear la imagen
+                // NOTA: Asegúrate que tus archivos sean .jpeg (minúsculas). 
+                // Si son .jpg cambia la extensión abajo.
+                div.innerHTML = `<img src="imgs/g${i}.jpeg" alt="Galería Zaragoza Boxing ${i}" loading="lazy">`;
+                
+                // Agregar al contenedor principal
+                galleryContainer.appendChild(div);
+            }
+        });
+
+        // 2. Efecto Navbar Scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+
+        // 3. Menú Móvil
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+        if(mobileMenu){
+            mobileMenu.addEventListener('click', () => {
+                mobileMenu.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+            document.querySelectorAll('.nav-menu a').forEach(n => n.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            }));
+        }
+
+        // 4. Animación Fade In
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
